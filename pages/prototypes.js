@@ -25,11 +25,11 @@ export default function Prototypes() {
 
         <div className="grid">
           <a
-            href="https://ada-blog-seven.vercel.app/"
+            href="https://paying-attention.tobol.ski/"
             className="card"
             target="_blank"
           >
-            <h2>Ada AI Digest &rarr;</h2>
+            <h2>Paying Attention &rarr;</h2>
             <p>
               A local intelligence appliance that reads through top AI stories
               daily and writes up digests with weekly and monthly trend reports.
