@@ -25,6 +25,17 @@ export default function Prototypes() {
 
         <div className="grid">
           <a
+            href="https://introverted.tobol.ski/"
+            className="card"
+            target="_blank"
+          >
+            <h2>Introversion&ndash;Extraversion Range &rarr;</h2>
+            <p>
+              An 18-question quiz that maps your range across six facets of
+              extraversion instead of sorting you into a single box.
+            </p>
+          </a>
+          <a
             href="https://paying-attention.tobol.ski/"
             className="card"
             target="_blank"
