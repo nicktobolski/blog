@@ -25,7 +25,7 @@ export default function Prototypes() {
 
         <div className="grid">
           <a
-            href="https://introverted.tobol.ski/"
+            href="https://introverted.quixottica.com/"
             className="card"
             target="_blank"
           >
@@ -36,7 +36,7 @@ export default function Prototypes() {
             </p>
           </a>
           <a
-            href="https://paying-attention.tobol.ski/"
+            href="https://paying-attention.quixottica.com/"
             className="card"
             target="_blank"
           >
@@ -47,7 +47,7 @@ export default function Prototypes() {
             </p>
           </a>
           <a
-            href="https://bananacci.tobol.ski/"
+            href="https://bananacci.quixottica.com/"
             className="card"
             target="_blank"
           >
@@ -56,7 +56,7 @@ export default function Prototypes() {
              Fix windows volume key usability problem in a playful way.            </p>
           </a>
           <a
-            href="https://www.quixottica.com/"
+            href="https://team-stats.quixottica.com/"
             className="card"
             target="_blank"
           >
