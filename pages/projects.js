@@ -25,7 +25,7 @@ export default function Prototypes() {
 
         <div className="grid">
           <a
-            href="https://github.com/nicktobolski/bananacci"
+            href="https://bananacci.tobol.ski/"
             className="card"
             target="_blank"
           >
